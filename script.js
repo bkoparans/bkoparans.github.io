@@ -1,0 +1,1 @@
+const root=document.documentElement;try{root.lang=localStorage.getItem('ta-lang')==='en'?'en':'tr'}catch{};document.querySelector('#lang').addEventListener('click',()=>{root.lang=root.lang==='tr'?'en':'tr';try{localStorage.setItem('ta-lang',root.lang)}catch{}});
