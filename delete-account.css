@@ -1,0 +1,16 @@
+.deletion-card{max-width:690px;margin:2rem auto;padding:clamp(20px,5vw,40px);box-sizing:border-box}
+.deletion-card form{display:grid;gap:10px;margin:24px 0}
+.deletion-card input:not([type=checkbox]){padding:13px 14px;border:1px solid #a5bdcf;border-radius:10px;background:#fff;color:#14354f;font:inherit;width:100%;box-sizing:border-box}
+.deletion-card .confirm{display:flex;align-items:flex-start;gap:9px;margin:8px 0;line-height:1.5}
+.deletion-card .confirm input{accent-color:#3d7822;min-width:19px;height:19px}
+.deletion-card button{padding:13px;border-radius:10px;border:0;cursor:pointer;font:inherit;font-weight:700}
+.deletion-card .danger{background:#a02535;color:white}
+.deletion-card .secondary{background:#133c59;color:white}
+.deletion-card button:disabled{opacity:.5;cursor:wait}
+.deletion-card .warning{padding:16px 18px;background:#fce8e7;border:1px solid #e5adb3;border-radius:12px;color:#7d2531}
+.deletion-card .warning p{margin-bottom:0}
+.deletion-card [role=status]{background:#e4f1fa;padding:12px;border-radius:10px}
+.deletion-card [role=status].failure{background:#fce8e7;color:#7d2531}
+.deletion-card details{padding:13px;border:1px solid #c4dce9;border-radius:10px}
+.deletion-card summary{cursor:pointer;color:#173b5a;font-weight:bold}
+.deletion-card [hidden]{display:none!important}
